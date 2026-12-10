@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: radial-gradient(circle at 50% 40%, #2b0b0b, #100303);
+    color: #d4af70;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    min-height: 100vh;
+}
+#successPanel{
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 35px 0;
+}
+#successHeader{
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 1px solid #8c6a35;
+
+    p{
+        font-size: 14px;
+        letter-spacing: 3px;
+        margin-bottom: 18px;
+    }
+    h1{
+        font-size: 34px;
+        letter-spacing: 4px;
+        margin-bottom: 18px;
+    }
+}
+#successWelcome{
+    font-size: 16px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+#revelation{
+    text-align: center;
+    padding: 55px 20px 35px;
+
+    h2{
+        font-size: 28px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+    }
+}
+#revelationText{
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+#imageSection{
+    text-align: center;
+    padding: 35px 20px 55px;
+    
+    h2{
+        font-size: 22px;
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+    }
+}
+#ramanujaImage{
+    display: block;
+    width: 85%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #8c6a35;
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(212, 175, 112, 0.15);
+}
+#keepsakesSection{
+    text-align: center;
+    padding: 40px 20px 60px;
+    border-top: 1px solid #8c6a35;
+
+    h2{
+        font-size: 24px;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+    p{
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 30px;
+        opacity: 0.9;
+    }
+    button{
+        background-color: transparent;
+        color: #d4af70;
+        border: 1px solid #d4af70;
+        padding: 14px 25px;
+        margin: 10px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 13px;
+        letter-spacing: 2px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+    button:hover{
+        background-color: #d4af70;
+        color: #100303;
+        box-shadow: 0 0 15px #d4af70;
+        scale: 1.04;
+    }
+    button:active{
+        scale: 0.97;
+    }
+}
+#certificate{
+    background-color: #f5e8c8;
+    color: #3b2415;
+    width: 85%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 45px 35px;
+    text-align: center;
+    border: 3px double #8c6a35;
+    outline: 1px solid #8c6a35;
+    outline-offset: 6px;
+    h1{
+        font-size: 32px;
+        letter-spacing: 4px;
+        margin-bottom: 15px;
+    }
+    h2{
+        font-size: 20px;
+        letter-spacing: 2px;
+        margin-bottom: 35px;
+    }
+    p{
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 18px;
+    }
+}
+#certificateName{
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 30px 0;
+    border-bottom: 1px solid #8c6a35;
+    padding-bottom: 12px;
+    display: inline-block;
+    min-width: 65%;
+}
+#certificateDate{
+    font-style: italic;
+    font-size: 14px;
+    margin-top: 35px;
+}
+@media print{
+    @page{size: A4 landscape; margin: 15mm;}
+    body{background: white;}
+    #successHeader, #revelation, #imageSection, #keepsakesSection{
+        display: none;
+    }
+    #certificate{
+        display: block;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        outline: none;
+        box-shadow: none;
+        page-break-inside: avoid;
+        background-color: #f5e8c8;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        height: 100vh;
+    }
+    #successPanel{
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+}

@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: radial-gradient(circle at 50% 40%, #2b0b0b, #100303);
+    color: #d4af70;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    min-height: 100vh;
+}
+#missionHeader{
+    width: 100%;
+    padding: 30px 40px;
+    text-align: center;
+    border-bottom: 1px solid #b99a69;
+    background-color: rgba(0, 0, 0, 0.2);
+
+    p:first-child{
+        font-size: 12px;
+        letter-spacing: 3px;
+        color: #b99a69;
+        text-transform: uppercase;
+    }
+    h1{
+        font-size: 36px;
+        letter-spacing: 5px;
+        font-weight: 700;
+        color: #e5c17b;
+        margin: 20px 0;
+    }
+}
+#welcomeMessage{
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #c5a477;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+#door001{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 70vh;
+    width: 85%;
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 35px;
+    border: 1px solid rgba(185, 154, 105, 0.4);
+    background-color: rgba(0, 0, 0, 0.2);
+    h3{
+        font-size: 25px;
+        letter-spacing: 3px;
+        color: #e5c17b;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-decoration: underline;
+    }
+    p{
+        font-size: 15px;
+        line-height: 1.8;
+        color:#c5a477;
+        max-width: 550px;
+        margin-bottom: 25px;
+    }
+    h4{
+        font-size: 18px;
+        letter-spacing: 3px;
+        color: #d4af70;
+        font-weight: 600;
+        margin-top: 15px;
+    }
+    #answer001{
+        width: 180px;
+        padding: 12px;
+        background-color: rgba(0, 0, 0, 0.3);
+        border-radius: 6px;
+        border: 1px solid #795b3b;
+        color: #e5c17b;
+        font-family: inherit;
+        text-align: center;
+        outline: none;
+    }
+    #unlock001{
+        width: 200px;
+        height: 45px;
+        margin-top: 15px;
+        padding: 5px;
+        background-color: #180606;
+        color: #e5c17b;
+        border: 1px solid #b99a69;
+        border-radius: 6px;
+        font-family: inherit;
+        font-size: 12px;
+        letter-spacing: 2px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+    #unlock001:hover{
+        background-color: #e5c17b;
+        color: #180606;
+        border-color: #100303;
+        scale: 1.04;
+        box-shadow: 0 0 15px #d4af70;
+        font-weight: 600;
+    }
+    #unlock001:active{
+        scale: 0.97;
+    }
+    p:last-child{
+        display: none;
+        margin-top: 20px;
+    }
+}
