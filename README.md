@@ -1,2 +1,18 @@
-# PROJECT-DIVYA
-A game where you unlock a system of doors using clues and retrieve the image of a GREAT saint!
+PROJECT DIVYA 
+THE LOST IMAGE
+
+This is a web-based quiz game where you use clues to enter numbers which crack a system of seals to retrieve the lost image of an ancient Indian saint(Bhagavad Ramanujacharya).
+
+How to play?
+Press the continue button once the website loads.
+Read the instructions and click on "BEGIN INVESTIGATION".
+Enter your name in the input box and click "IDENTIFY INVESTIGATOR".
+Leave it empty if you want to stay anonymous.
+Now you're in the actual quiz room. You get ten clues. Crack the ten numbers to retrieve the image.
+You can download a certificate and the image.
+Congrats! You've cracked the centuries-old puzzle!
+
+Technology Used:
+HTML : website base
+CSS : styling the web pages
+JS : Logical system of the project
