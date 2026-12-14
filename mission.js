@@ -479,6 +479,7 @@ function checkAnswer() {
             return;
         }
         if(answer === 6){
+            console.log("Door 8 comparison:", answer, answer === 6, typeof answer);
             doorStatus[currentDoor] = "Completed";
             if(checkingSkippedDoors === true){
                 skippedDoors--;
