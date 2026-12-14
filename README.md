@@ -16,3 +16,6 @@ Technology Used:
 HTML : website base
 CSS : styling the web pages
 JS : Logical system of the project
+
+Additional features added as an update:
+With the latest update, players can skip a door after three failed updates and return to it after completing the known doors! This was added so as to ensure that players can progress even when they don't know the answer.
